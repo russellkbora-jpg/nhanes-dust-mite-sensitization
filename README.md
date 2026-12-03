@@ -2,8 +2,6 @@
 
 Analyzing CDC NHANES 2005-2006 allergen-specific IgE data in Python/pandas.
 
-Status: findings filled Nov 25, 2026, from the actual run. Ready to ship with the notebook.
-
 ## The questions
 
 1. What share of Americans are sensitized to dust mites?
@@ -35,4 +33,4 @@ Merged the four files on SEQN, kept the 8,257 people with both mite IgEs measure
 
 ## How to run
 
-Upload `nhanes_allergy_starter.ipynb` to Google Colab and run the cells top to bottom. The notebook downloads the CDC files itself. The Q2 demographics run used the same merge and sensitized flag, with age bands restricted to ages 6 and older.
+Upload `nhanes_dust_mite_sensitization.ipynb` to Google Colab and run the cells top to bottom. The notebook downloads the CDC files itself. The Q2 demographics run used the same merge and sensitized flag, with age bands restricted to ages 6 and older.
