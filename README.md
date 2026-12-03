@@ -14,6 +14,9 @@ CDC NHANES 2005-2006 allergy component, public and de-identified. Files: AL_IGE_
 
 Sensitized means either Der p 1 (LBXID1) or Der f 1 (LBXID2) at or above 0.35 kU/L, the clinical cutoff. Variables: LBXID1 (D. pteronyssinus), LBXID2 (D. farinae), LBXIGE (total IgE), RIDAGEYR, RIAGENDR (1 = male, 2 = female), RIDRETH1 (1 = Mexican American, 2 = Other Hispanic, 3 = Non-Hispanic White, 4 = Non-Hispanic Black, 5 = Other Race - Including Multi-Racial, per the CDC DEMO_D codebook).
 
+Sources: CDC NHANES 2005-2006 (data and documentation): https://wwwn.cdc.gov/nchs/nhanes/continuousnhanes/default.aspx?BeginYear=2005
+Comparison prevalence: Salo et al., Journal of Allergy and Clinical Immunology, 2014.
+
 ## Method
 
 Merged the four files on SEQN, kept the 8,257 people with both mite IgEs measured and AGQ100 answered, and flagged sensitized as either mite IgE at or above 0.35 kU/L. Age bands use ages 6 and older (n = 7,398), matching the weighted prevalence framing: 6-12, 13-19, 20-39, 40-59, 60+. Children under 6 (n = 859, 11.1 percent sensitized) are reported separately, not folded into the 6-12 band. All percentages below are unweighted sample percentages, not survey-weighted national estimates.
